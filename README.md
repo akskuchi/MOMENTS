@@ -2,8 +2,8 @@
 A corpus of video fragments extracted from football games in [SoccerReplay-1988](https://huggingface.co/datasets/Homie0609/SoccerReplay-1988). For each video fragment (`*.mp4`) the dataset includes an 'importance' annotation (```important``` or ```non-important```), associated audio commentary (`*_v2.wav`), and its corresponding textual transcription (`*_v2.json`).
 
 For obtaining access to the MOMENTS dataset, follow these steps:
-1. Request access to the [SoccerReplay-1988 dataset](https://huggingface.co/datasets/Homie0609/SoccerReplay-1988) by signing this [NDA form](https://bifbrprted3.feishu.cn/share/base/form/shrcnkMPY0WTotp0K3mtjJtMgSf).
-2. Upon receiving access to SoccerReplay-1988, please forward the information to [this email](mailto:a.k.surikuchi@uva.nl).
+1. Request access to the [SoccerReplay-1988 dataset](https://huggingface.co/datasets/Homie0609/SoccerReplay-1988) by signing their [NDA form](https://bifbrprted3.feishu.cn/share/base/form/shrcnkMPY0WTotp0K3mtjJtMgSf).
+2. Upon receiving access to SoccerReplay-1988, please forward the information to [this email](mailto:).
 
 **Structure:** We use game-ids provided in the SoccerReplay-1988 dataset to uniquely identify football games (e.g., `0jJj5Mme`). Each game contains important and non-important moments, and for both these classes, moments belonging to both halves of the game are placed under corresponding directories&mdash;`1/` & `2/`. Our code for experiments and analyses relies on the [data.json](data.json) file, that comprises IDs for all the 3954 moments in the dataset (e.g., `0jJj5Mme-1-IM_1`).
 ```
@@ -76,15 +76,7 @@ python -u analyses/influence_of_modalities.py --help
 python -u analyses/role_of_multimodality.py --help
 ```
 
-🔗 More details about the construction and usage of MOMENTS are available through our preprint:
+🔗 More details about the construction and usage of MOMENTS are available through our paper:
 ```
-@misc{surikuchi2026multimodalgoalpostability,
-      title={Where is the multimodal goal post? On the Ability of Foundation Models to Recognize Contextually Important Moments}, 
-      author={Aditya K Surikuchi and Raquel Fernández and Sandro Pezzelle},
-      year={2026},
-      eprint={2601.16333},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2601.16333}, 
-}
+
 ```
